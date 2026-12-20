@@ -18,4 +18,4 @@ Così ho trovato una strada mia. Ho studiato da autodidatta e ho costruito un me
 In questo libro non troverai muri di testo, ma solo quello che ti serve davvero per capire e far funzionare il codice, dalle basi fino alle stringhe.
 
 ---
-[← Indice](/C--_Per_adhd_dsa/) | [Capitolo 1 →](/C--_Per_adhd_dsa/Capitolo%201%20-%20La%20scatola%20degli%20attrezzi.html)
+[← Indice](/C--_Per_adhd_dsa/) | [Capitolo 1 →](/C--_Per_adhd_dsa/cap-1.md)
