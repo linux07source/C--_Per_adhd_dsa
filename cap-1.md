@@ -147,3 +147,6 @@ int main() {
 - [ ] **Giro 3:** Riscrivi tutto da zero senza guardare.
 
 Quando al terzo giro compila al primo colpo, hai ufficialmente sbloccato le basi del C++.
+
+---
+[← Capitolo 0](/C--_Per_adhd_dsa/cap-0.html) | [Indice](/C--_Per_adhd_dsa/) | [Capitolo 2 →](/C--_Per_adhd_dsa/cap-2.html)

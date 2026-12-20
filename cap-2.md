@@ -135,3 +135,6 @@ lettera = 'AB';
 - [ ] **Giro 1:** Copia i tipi in un file `.cpp` e stampali tutti con `cout`.
 - [ ] **Giro 2:** Crea la scheda di un prodotto (nome `string`, codice `char`, prezzo `double`, sconto `float`, disponibile `bool`, `const` per l'IVA).
 - [ ] **Giro 3:** Scrivi da zero almeno un esempio per ogni tipo senza guardare.
+
+---
+[← Capitolo 1](/C--_Per_adhd_dsa/cap-1.html) | [Indice](/C--_Per_adhd_dsa/) | [Capitolo 3 →](/C--_Per_adhd_dsa/cap-3.html)

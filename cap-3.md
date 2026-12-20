@@ -155,3 +155,6 @@ if (x > 0 && < 10) {
 - [ ] **Giro 1:** Copia i blocchi `if/else`, `while` e `for` in un file `.cpp` e falli girare.
 - [ ] **Giro 2:** Scrivi un programma che chiede un numero e dice se è pari (`% 2 == 0`) o dispari, poi stampa il conto alla rovescia da 5 a 1.
 - [ ] **Giro 3:** Scrivi da zero un `for` con `&&` o `||` senza guardare gli appunti.
+
+---
+[← Capitolo 2](/C--_Per_adhd_dsa/cap-2.html) | [Indice](/C--_Per_adhd_dsa/)
