@@ -63,7 +63,7 @@
     main {
       max-width: 820px;
       margin: 0 auto;
-      padding: 24px 20px 60px;
+      padding: 20px 20px 60px;
     }
 
     a { color: var(--link); }
@@ -113,6 +113,83 @@
       border: none;
       border-top: 1px solid var(--border);
       margin: 28px 0;
+    }
+
+    /* Tendina a destra */
+    .toc-right {
+      display: flex;
+      justify-content: flex-end;
+      margin: 4px 0 18px;
+    }
+
+    .toc-dropdown {
+      position: relative;
+    }
+
+    .toc-btn {
+      list-style: none;
+      cursor: pointer;
+      padding: 8px 14px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: var(--code-bg);
+      color: var(--text);
+      font-size: 0.95rem;
+      font-weight: 700;
+      user-select: none;
+    }
+
+    .toc-btn::-webkit-details-marker {
+      display: none;
+    }
+
+    .toc-panel {
+      position: absolute;
+      right: 0;
+      top: calc(100% + 8px);
+      min-width: 260px;
+      max-width: 90vw;
+      padding: 12px 16px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: var(--bg);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.25);
+      z-index: 20;
+    }
+
+    .toc-panel ul {
+      margin: 0;
+      padding-left: 18px;
+    }
+
+    .toc-panel li {
+      margin: 8px 0;
+    }
+
+    /* Copertina responsive */
+    .cover-wrap {
+      width: 100%;
+      margin: 0 auto 24px;
+      text-align: center;
+    }
+
+    .cover-img {
+      display: block;
+      width: auto;
+      max-width: 320px;
+      max-height: 60vh;
+      height: auto;
+      margin: 0 auto;
+      object-fit: contain;
+      border-radius: 14px;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.22);
+    }
+
+    @media (max-width: 600px) {
+      .cover-img {
+        max-width: 210px;
+        max-height: 45vh;
+      }
     }
   </style>
   <script>
